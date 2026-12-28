@@ -1,5 +1,11 @@
 # 🎧 Eclipse Productions Oy Website
 
+> ⚠️ **Project status: studio closed**
+> Eclipse Productions no longer operates. This website is kept online
+> **for portfolio and demonstration purposes only**. Booking is disabled and
+> no real services are offered. The contact details and address below are
+> historical and no longer active.
+
 A modern, responsive website for **Eclipse Productions Oy** — a professional music studio and production company located in Helsinki, Finland. The site features an integrated booking system, user authentication, audio player, and comprehensive service showcase.
 
 ## 🎵 Features
