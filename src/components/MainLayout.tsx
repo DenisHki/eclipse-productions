@@ -6,6 +6,7 @@ import Navbar from "./Navbar";
 import Music from "./Music";
 import VideoHero from "./VideoHero";
 import { Helmet } from "react-helmet-async";
+import ClosedBanner from "./shared/ClosedBanner";
 
 function MainLayout() {
   return (
@@ -63,6 +64,7 @@ function MainLayout() {
       <VideoHero />
       <div className="px-4 pt-8">
         <div className="max-w-screen-xl mx-auto">
+          <ClosedBanner variant="dark" />
           <Home />
           <Services />
           <Music />

@@ -13,6 +13,7 @@ import { useBookings } from "../hooks/useBookings";
 import { BookingEvent } from "../types/booking";
 import { useAuth } from "../context/AuthContext";
 import { AuthModal } from "./auth/AuthModal";
+import ClosedBanner from "./shared/ClosedBanner";
 
 const locales = { "fi-FI": fi };
 const localizer = dateFnsLocalizer({
@@ -189,6 +190,8 @@ export default function BookingPage() {
       </Helmet>
       <Header />
       <div className="w-full md:w-11/12 lg:w-4/5 mx-auto">
+        <ClosedBanner />
+
         {selectedRange && !showForm && (
           <div className="mt-6 mx-auto max-w-md lg:max-w-2xl p-6 border border-white/10 rounded-2xl bg-[#1a1a1a] shadow-lg">
             <div className="text-center lg:text-left space-y-2 sm:space-y-2 lg:space-y-4">

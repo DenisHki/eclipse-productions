@@ -1,5 +1,10 @@
 export const translations = {
   en: {
+    // Closed Notice
+    closedNotice: {
+      title: "The studio is permanently closed",
+      text: "Eclipse Productions no longer operates. This website is kept online as a portfolio demonstration project, so bookings are disabled.",
+    },
     // Auth
     auth: {
       logIn: "Log In",
@@ -352,6 +357,12 @@ export const translations = {
   },
 
   fi: {
+    // Closed Notice
+    closedNotice: {
+      title: "Studio on suljettu pysyvästi",
+      text: "Eclipse Productions ei ole enää toiminnassa. Tämä sivusto on säilytetty portfolio-demona, joten varaukset on poistettu käytöstä.",
+    },
+
     // Auth
     auth: {
       logIn: "Kirjaudu sisään",
@@ -368,7 +379,8 @@ export const translations = {
       hasAccount: "Onko sinulla jo tili?",
       forgotPassword: "Unohditko salasanan?",
       resetPassword: "Palauta salasana",
-      resetEmailSent: "Salasanan palautuslinkki lähetetty. Tarkista sähköpostisi.",
+      resetEmailSent:
+        "Salasanan palautuslinkki lähetetty. Tarkista sähköpostisi.",
       backToLogin: "Takaisin kirjautumiseen",
       errors: {
         passwordsMismatch: "Salasanat eivät täsmää",
